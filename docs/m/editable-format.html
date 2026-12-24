@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>讓 AI 產出能改、能檢查的格式｜方法集章簿</title><meta name="description" content="不要直接要成品檔，改要一份人看得懂、AI 能改、工具能檢查的文字格式。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="editable-format"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead think"><div class="wrap"><p>思考方式：做決定前先想一遍</p><h1>讓 AI 產出能改、能檢查的格式</h1><p class="one">不要直接要成品檔，改要一份人看得懂、AI 能改、工具能檢查的文字格式。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者用一種音樂文字語法跟 AI 合作，寫出三個樂章的交響詩。每小節拍數不對，工具會立刻報錯，AI 就能自己修。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>選一種你常做的產出</b><small>例如關卡配置、對話腳本、配色、場景物件清單。</small></span></label></li><li><label><input type="checkbox" data-k="setup" data-i="1"><span><b>定一個文字格式</b><small>JSON、Markdown 或表格都可以，自己要讀得懂。</small></span></label></li></ol></section>
+<section><h2>每兩週做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>手寫一個正確範例</b><small>AI 會跟著你的範例走。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>列出三條一定要成立的規則</b><small>例如「每關至少一個出口」「座標不能重疊」。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>請 AI 照格式產出</b><small>先少量，三筆就好。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>用工具檢查規則</b><small>寫成小腳本，錯誤訊息要指出是哪一筆。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>把錯誤交還給 AI 修</b><small>修到全部通過。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="5"><span><b>轉成最後要的檔案</b><small>匯入 Unity、Blender 或網頁。</small></span></label></li></ol></section>
+<section><h2>請 AI 照格式產出</h2><pre id="tpl">這是一筆正確的範例：
+```
+＿＿
+```
+
+一定要成立的規則：
+1.
+2.
+3.
+
+請：
+1. 先寫一支檢查腳本，錯誤要指出是哪一筆、違反哪一條。
+2. 產出 3 筆新資料。
+3. 用腳本檢查，修到全部通過，再給我看。</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>用在作品集、面試或接案</h2><p>作品說明可以寫「關卡由文字檔產生，並用腳本檢查可過關」，同時展示設計和技術能力。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>AI 生的圖或音樂差一點點，卻改不動</li><li>想把關卡、對話、數值交給 AI 產</li><li>同樣的內容要輸出成很多版本</li></ul></section>
+<section><h2>需要準備</h2><p>不需要特別的帳號或設備。</p><p>每輪約 60 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://docs.google.com/presentation/d/1DS7b7gW4IEDFp2jB_lkUU5897w-HKi4ZPYObqSQNHx4/edit?usp=sharing" target="_blank" rel="noopener">我和 Antigravity/Gemini 一起寫了人生第一首交響曲</a><br>Weizhong Yang（zonble）</p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="dataset.html">做一份以前很難做的資料集</a></li><li><a href="model-picks.html">模型挑選，程式計算</a></li><li><a href="traceable-edits.html">AI 每次修改都留理由和版本</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

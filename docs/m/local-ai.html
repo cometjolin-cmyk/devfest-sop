@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>挑模型，先看記憶體裝不裝得下｜方法集章簿</title><meta name="description" content="在自己的電腦跑 AI，第一關是記憶體容量，再來才是速度。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="local-ai"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead know"><div class="wrap"><p>技術觀念：理解原理</p><h1>挑模型，先看記憶體裝不裝得下</h1><p class="one">在自己的電腦跑 AI，第一關是記憶體容量，再來才是速度。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者實測，其中一張 8GB 顯示卡跑小模型約半秒就開始回答，換成裝不下的模型要等 45 秒。只要裝得下，較大的混合專家模型反而可能比較小的模型快。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>查你的顯示記憶體大小</b><small>Windows 看工作管理員的 GPU；Mac 看記憶體總量。</small></span></label></li><li><label><input type="checkbox" data-k="setup" data-i="1"><span><b>安裝一個本地模型工具</b><small>講者用 LM Studio。</small></span></label></li></ol></section>
+<section><h2>每季做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>從小模型開始測</b><small>講者的測試中，8GB 適合 E2B、E4B 這類小模型。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>問自己的 5 個真實問題</b><small>不要只看排行榜。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>記下多久開始回答、每秒幾個字</b><small>開始變得很慢，通常是記憶體不夠。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>跟雲端模型比品質</b><small>同樣 5 題，標出可以接受的。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>決定哪些工作用本地</b><small>例如翻譯、摘要、整理檔名。</small></span></label></li></ol></section>
+<section><h2>模型測試表</h2><pre id="tpl">電腦：　　顯示記憶體：
+
+| 模型 | 檔案大小 | 多久開始回答 | 速度 | 5 題可用幾題 |
+|---|---|---|---|---|
+|  |  |  |  |  |
+
+適合交給本地的工作：
+還是要用雲端的工作：</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>要注意</h2><p>講者任職於筆電廠商，數據來自自家機種。買之前請再看其他來源的測試。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>想買或換筆電跑 AI</li><li>資料不能上傳雲端</li><li>想省 API 費用</li></ul></section>
+<section><h2>需要準備</h2><p>可以跑本地模型的電腦</p><p>每輪約 45 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://drive.google.com/file/d/1kgwuCeK_EIk-Qt77GTzBjM6meVbtzqig/view" target="_blank" rel="noopener">Gemma 4 模型效能實測與在翻轉筆記本上的實際應用</a><br>Andy Chu（簡報署名 Ivan Chen）</p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="speculative.html">先猜再驗：讓大模型變快</a></li><li><a href="ai-audio.html">替作品加上聲音</a></li><li><a href="model-picks.html">模型挑選，程式計算</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

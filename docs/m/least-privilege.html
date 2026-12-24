@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>權限用借的，時間到就收回｜方法集章簿</title><meta name="description" content="平常只給最小權限，需要時限時借用，並定期收回沒用到的。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="least-privilege"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead method"><div class="wrap"><p>做事方法：有步驟，可以反覆做</p><h1>權限用借的，時間到就收回</h1><p class="one">平常只給最小權限，需要時限時借用，並定期收回沒用到的。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者把雲端權限管理拆成盤點、收斂、限縮、試算、限時借用和稽核。大公司的做法，縮小後也適合個人帳號和小團隊。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>列出所有帳號和金鑰</b><small>只寫名稱和用途，不要寫內容。</small></span></label></li><li><label><input type="checkbox" data-k="setup" data-i="1"><span><b>開啟兩步驟驗證</b><small>從信箱、GitHub 和雲端帳號開始。</small></span></label></li></ol></section>
+<section><h2>每月做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>找出 90 天沒用到的權限</b><small>移除或停用。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>把永久權限改成有期限</b><small>GitHub token 只選需要的 repo，並設到期日。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>改之前先想會壞掉什麼</b><small>列出使用這把金鑰的程式。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>申請人和核准人分開</b><small>小組專題由另一位組員同意合併。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>記下這次收回了什麼</b><small>下個月從這份清單開始。</small></span></label></li></ol></section>
+<section><h2>權限盤點表</h2><pre id="tpl">| 帳號或金鑰名稱 | 用途 | 範圍 | 到期日 | 上次使用 | 處理 |
+|---|---|---|---|---|---|
+|  |  |  |  |  | 保留／縮小／移除 |
+
+注意：這張表不要寫密碼或金鑰內容。</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>用在作品集、面試或接案</h2><p>接案時主動說「請給我只能改這個專案的權限，結案後收回」，會讓客戶放心。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>專題小組共用一組管理員帳號</li><li>金鑰放了很久沒換</li><li>接案要拿客戶的帳號</li></ul></section>
+<section><h2>需要準備</h2><p>不需要特別的帳號或設備。</p><p>每輪約 40 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://drive.google.com/file/d/1R2OWoW_xs6ecA-rpJWaJK2gp_0LMG1JL/view" target="_blank" rel="noopener">AgentOps：以 ADK × MCP 打造 GCP IAM 自治系統</a><br>Rex Shih（石璨華）</p><p><a href="https://drive.google.com/file/d/1YWr59EcXgKL25oqsashYfshdQIN1lKOb/view" target="_blank" rel="noopener">補充簡報</a></p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="agent-check.html">安裝 AI 外掛前先檢查</a></li><li><a href="agent-permission.html">AI 可以提議，權限由程式決定</a></li><li><a href="data-minimum.html">最安全的資料，是沒有存的資料</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

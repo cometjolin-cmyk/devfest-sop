@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每次改動留一個斷點｜方法集章簿</title><meta name="description" content="先寫清楚要改什麼、不改什麼，再動手，做完封存。隔幾週回來也接得上。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="change-notes"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead method"><div class="wrap"><p>做事方法：有步驟，可以反覆做</p><h1>每次改動留一個斷點</h1><p class="one">先寫清楚要改什麼、不改什麼，再動手，做完封存。隔幾週回來也接得上。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者的旅行紀錄 App 累積了 30 多個獨立的變更紀錄。隔了幾週重開，AI 讀完規格就能接著做，不會改壞舊功能。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>在專案建立 changes/ 資料夾</b><small>裡面再建一個 archive/。</small></span></label></li></ol></section>
+<section><h2>每週做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>寫提案</b><small>動機、範圍、這次不做什麼。十行以內。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>確認方向再寫程式</b><small>自己讀一次，或請組員看過。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>拆成可以打勾的任務</b><small>每一項都要看得出做完了沒有。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>照任務做，做完就打勾</b><small>中途想到的新功能，另外開一份。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>封存並寫下日期</b><small>檔名用「日期-改了什麼」。</small></span></label></li></ol></section>
+<section><h2>變更紀錄</h2><pre id="tpl"># 日期-改了什麼
+
+## 為什麼要改
+
+## 這次做
+-
+
+## 這次不做
+-
+
+## 任務
+- [ ]
+- [ ]
+
+## 做完後的發現
+</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>用在作品集、面試或接案</h2><p>封存資料夾就是現成的專案歷程。面試時挑一筆說明取捨，比描述整個專案更有說服力。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>專案做一半，過兩週忘了做到哪</li><li>AI 改 A 卻弄壞 B</li><li>組員問「當時為什麼這樣設計」</li></ul></section>
+<section><h2>需要準備</h2><p>不需要特別的帳號或設備。</p><p>每輪約 30 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://bit.ly/sakana20261213" target="_blank" rel="noopener">看得見的 Agent，摸得著的雲端</a><br>Max Huang</p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="spec-first.html">規格先行的 AI 生產線</a></li><li><a href="ai-gates.html">替 AI 設關卡</a></li><li><a href="traceable-edits.html">AI 每次修改都留理由和版本</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

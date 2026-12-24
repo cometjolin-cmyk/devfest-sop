@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每次修改都留理由和版本｜方法集章簿</title><meta name="description" content="讓 AI 提案，由你決定；每一版都記得是誰改的、從哪一版改的、為什麼。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="traceable-edits"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead method"><div class="wrap"><p>做事方法：有步驟，可以反覆做</p><h1>AI 每次修改都留理由和版本</h1><p class="one">讓 AI 提案，由你決定；每一版都記得是誰改的、從哪一版改的、為什麼。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者的剪輯系統不會覆蓋舊版本。AI 工作時人也改了檔案，就把 AI 的操作重放到人的版本上，重放不了就停下來。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>決定版本放哪裡</b><small>Git 最好；素材檔可以用「名稱_v03」加一份版本表。</small></span></label></li><li><label><input type="checkbox" data-k="setup" data-i="1"><span><b>定好作者標記</b><small>例如 human、agent。</small></span></label></li></ol></section>
+<section><h2>每兩週做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>請 AI 提出修改清單</b><small>每一項附理由，先不要改。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>逐項接受、修改或拒絕</b><small>不要整批同意。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>存成新版本</b><small>寫下作者和來源版本。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>檢查結果本身</b><small>打開檔案看長度、數量、內容。工具說成功不等於結果正確。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>統計你改掉了什麼</b><small>同一種修正出現三次，就寫成規則。</small></span></label></li></ol></section>
+<section><h2>版本表</h2><pre id="tpl">| 版本 | 來源版本 | 誰改的 | 改了什麼 | 理由 |
+|---|---|---|---|---|
+| v01 | 無 | human | 初版 |  |
+
+我最常改掉 AI 的：
+1.
+2.
+
+要寫成規則的：</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>用在作品集、面試或接案</h2><p>放一張「AI 初稿和我的定稿」對照圖，並說明你改了什麼。這能回答「哪些是你做的」。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>AI 覆蓋了你改好的內容</li><li>小組同時改同一份作品</li><li>想知道自己常常改掉 AI 的什麼</li></ul></section>
+<section><h2>需要準備</h2><p>不需要特別的帳號或設備。</p><p>每輪約 45 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://drive.google.com/file/d/1htnFgcf1Q093gj2PFuii4c05nYsE-TP_/view" target="_blank" rel="noopener">AI-Native Deployment in Media Tech</a><br>Tony Tong</p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="change-notes.html">每次改動留一個斷點</a></li><li><a href="ai-rules.html">把糾正變成 AI 規則</a></li><li><a href="editable-format.html">讓 AI 產出能改、能檢查的格式</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

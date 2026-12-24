@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模型挑選，程式計算｜方法集章簿</title><meta name="description" content="讓 AI 從你審過的選項裡挑，數字和規則交給程式算。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="model-picks"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead think"><div class="wrap"><p>思考方式：做決定前先想一遍</p><h1>模型挑選，程式計算</h1><p class="one">讓 AI 從你審過的選項裡挑，數字和規則交給程式算。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者測過讓模型自己寫數字，177 個裡錯了 149 個；改成只挑畫面，141 次全對，速度也比較快。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>列出 AI 目前做的每件事</b><small>一件一行。</small></span></label></li><li><label><input type="checkbox" data-k="setup" data-i="1"><span><b>標上「判斷」或「計算」</b><small>有標準答案的都算計算。</small></span></label></li></ol></section>
+<section><h2>每三週做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>把一件計算搬回程式</b><small>每輪只搬一件。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>把可選的結果列成清單</b><small>清單以外的一律不顯示。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>準備一個固定的退路</b><small>AI 回答不合格時，顯示這個。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>把常見問題做成按鈕</b><small>按鈕直接給結果，不必問 AI，也不花錢。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>拿 20 個問題測</b><small>記下挑對幾次、平均多久。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="5"><span><b>設定用量上限</b><small>每人次數、輸出長度和預算警示。</small></span></label></li></ol></section>
+<section><h2>功能分工表</h2><pre id="tpl">| AI 現在做的事 | 判斷或計算 | 改由誰做 |
+|---|---|---|
+|  |  |  |
+
+允許的選項清單：
+-
+
+挑不出來時顯示：
+
+測試 20 題，挑對：＿＿ 題，平均＿＿ 秒</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>用在作品集、面試或接案</h2><p>遊戲也適用：AI 決定角色反應的類型，傷害和掉落由程式算。面試時這是很好的架構說明。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>AI 功能偶爾會講錯數字</li><li>想在遊戲或網站加 AI，又怕失控</li><li>AI 費用太高</li></ul></section>
+<section><h2>需要準備</h2><p>不需要特別的帳號或設備。</p><p>每輪約 60 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://yiichenhi.com/slides/genui-taipei/" target="_blank" rel="noopener">Flutter GenUI × Gemini：讓 Agent 回你一個畫面</a><br>Yii Chen</p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="editable-format.html">讓 AI 產出能改、能檢查的格式</a></li><li><a href="agent-permission.html">AI 可以提議，權限由程式決定</a></li><li><a href="prototype.html">幾天內做出能測的原型</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

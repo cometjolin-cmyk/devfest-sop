@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我的紀錄｜方法集章簿</title><meta name="description" content="已完成的輪次、下次時間與備份。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="index.html">今天</a><a href="routes.html">路線</a><a href="record.html" aria-current="page">我的紀錄</a></nav></div></header>
+<main id="main"><div class="hero"><div class="wrap" style="display:block"><h1 id="total">我的紀錄</h1><p class="lead">紀錄存在這個瀏覽器。換電腦或清除瀏覽資料之前，先下載備份。</p><div class="row" style="margin-top:18px"><button id="export">下載備份</button><label class="btn alt" for="import" style="position:relative">從備份還原<input type="file" id="import" accept="application/json,.json" style="position:absolute;inset:0;opacity:0;width:100%;cursor:pointer"></label></div></div></div>
+<section class="band"><div class="wrap"><h2>接下來</h2><ul class="list" id="up"></ul></div></section><section class="band"><div class="wrap"><h2>做過的每一輪</h2><ul class="list" id="log"></ul></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>替 AI 設計記憶｜方法集章簿</title><meta name="description" content="先想清楚 AI 要記什麼、記多久、何時忘記，再選資料庫。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="agent-memory"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead method"><div class="wrap"><p>做事方法：有步驟，可以反覆做</p><h1>替 AI 設計記憶</h1><p class="one">先想清楚 AI 要記什麼、記多久、何時忘記，再選資料庫。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者用會記得你吃過哪家紅豆餅的助理當例子。工具能存資料，但記憶的規則要由你的應用決定。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>寫下五個「需要記憶才能回答」的問題</b><small>例如「我上次在哪裡卡關？」</small></span></label></li><li><label><input type="checkbox" data-k="setup" data-i="1"><span><b>分成三種記憶</b><small>發生過的事、偏好和事實、做事步驟。</small></span></label></li></ol></section>
+<section><h2>每三週做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>選一個問題做到能回答</b><small>一輪一個。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>決定什麼時候寫入</b><small>使用者明確說了才記，偏好要先確認。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>決定怎麼找回來</b><small>有日期和類別就用條件查，描述模糊才用語意搜尋。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>做更新和刪除</b><small>使用者說「不喜歡了」要改得掉。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>關掉再打開測一次</b><small>跨對話還記得才算完成。</small></span></label></li></ol></section>
+<section><h2>記憶設計表</h2><pre id="tpl">| 問題 | 記什麼 | 屬於誰 | 留多久 | 何時刪除 |
+|---|---|---|---|---|
+|  |  |  |  |  |
+
+寫入條件：
+更新條件：
+使用者可以怎麼查看和刪除：</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>用在作品集、面試或接案</h2><p>做一個記得玩家選擇的 NPC，同時展示遊戲設計、資料設計和隱私處理。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>想做會記得使用者的角色或助理</li><li>聊天機器人每次都從零開始</li><li>遊戲 NPC 要記得玩家做過的事</li></ul></section>
+<section><h2>需要準備</h2><p>資料庫（範例使用 MongoDB Atlas）</p><p>每輪約 90 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://drive.google.com/file/d/1X292rxQe5PaqvmKz5Vf3a0mkdDTgEurb/view" target="_blank" rel="noopener">Agent memory with Google ADK and MongoDB</a><br>Brian Chang</p><p><a href="https://github.com/Brian0122/mongodb-adk-demo" target="_blank" rel="noopener">範例程式</a></p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="data-minimum.html">最安全的資料，是沒有存的資料</a></li><li><a href="model-picks.html">模型挑選，程式計算</a></li><li><a href="api-to-tool.html">把現有 API 變成 AI 工具</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把現有 API 變成 AI 工具｜方法集章簿</title><meta name="description" content="你已經寫好的 API，加上清楚的說明和權限，就能讓 AI 直接使用。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f7a6c4' stroke='%23c4122f' stroke-width='3'/%3E%3Cpath d='M9 16l5 5 9-10' fill='none' stroke='%23c4122f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body data-method="api-to-tool"><a class="skip" href="#main">跳到內容</a>
+<header class="site"><div class="wrap"><b><a href="../index.html">方法集章簿</a></b><nav aria-label="主選單"><a href="../index.html">今天</a><a href="../routes.html">路線</a><a href="../record.html">我的紀錄</a></nav></div></header>
+<main id="main">
+<div class="mhead tool"><div class="wrap"><p>工具：裝起來或接上就能用</p><h1>把現有 API 變成 AI 工具</h1><p class="one">你已經寫好的 API，加上清楚的說明和權限，就能讓 AI 直接使用。</p></div></div>
+<section class="band"><div class="wrap cols"><div>
+<section><h2>為什麼有用</h2><p>講者的結論是轉換不難，難的是設計和權限：看得到和用得到，要分開管。</p></section>
+<section><h2>準備，只做一次</h2><ol class="steps"><li><label><input type="checkbox" data-k="setup" data-i="0"><span><b>跑起講者的訂單範例</b><small>照 repo 的繁中說明，開三個終端機。</small></span></label></li><li><label><input type="checkbox" data-k="setup" data-i="1"><span><b>盤點你的 API</b><small>列出網址、用途，以及是讀還是寫。</small></span></label></li></ol></section>
+<section><h2>每三週做一輪</h2><ol class="steps"><li><label><input type="checkbox" data-k="loop" data-i="0"><span><b>挑一個只讀的 API</b><small>先不要碰會改資料的。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="1"><span><b>重寫它的說明</b><small>說明是給 AI 看的提示，要寫清楚什麼時候該用。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="2"><span><b>加進允許清單</b><small>沒有列進去的，AI 就看不到。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="3"><span><b>用五個問題測</b><small>看 AI 會不會選對工具、填對參數。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="4"><span><b>選錯就改說明再測</b><small>穩定後再開放下一個。</small></span></label></li><li><label><input type="checkbox" data-k="loop" data-i="5"><span><b>會改資料的要加人工確認</b><small>例如出貨前要你輸入確認。</small></span></label></li></ol></section>
+<section><h2>工具說明範本</h2><pre id="tpl">名稱：get_＿＿
+用途：查詢＿＿。當使用者問＿＿時使用。
+不要用在：＿＿
+參數：
+- ＿＿：格式是＿＿，例如＿＿
+回傳：＿＿
+找不到時：回傳＿＿
+
+測試問題：
+1.
+2.
+3.
+4.
+5.
+選對次數：＿＿ / 5</pre><button class="alt" id="copy">複製範本</button></section>
+<section><h2>用在作品集、面試或接案</h2><p>拿你做過的網站來加這一層，舊專案就有了新亮點。</p></section>
+</div><div class="aside"><section><h2>集章</h2><div id="slots"></div><p id="hint" style="margin:14px 0" aria-live="polite"></p><label for="note"><b>這一輪學到什麼</b></label><textarea id="note" rows="4" style="margin:6px 0 12px"></textarea><div class="row"><button id="stamp" disabled>蓋章，完成這一輪</button><button class="link" id="undo" hidden>取消上一個章</button></div><ul id="past" class="dots" style="margin-top:14px"></ul></section>
+<section><h2>什麼時候用</h2><ul class="dots"><li>有現成網站或後端想加 AI</li><li>想學 MCP，但不知道從哪裡開始</li><li>公司想讓 AI 查內部資料</li></ul></section>
+<section><h2>需要準備</h2><p>Python 3.11 以上</p><p>每輪約 90 分鐘</p></section>
+<section><h2>原始簡報</h2><p><a href="https://speakerdeck.com/j796160836/dang-api-gateway-yu-shang-mcp-rang-qi-ye-ji-you-api-bian-cheng-ai-agent-de-gong-ju" target="_blank" rel="noopener">當 API Gateway 遇上 MCP</a><br>Johnny Sung（宋岡諺）</p><p><a href="https://github.com/j796160836/api-gateway-mcp-demo" target="_blank" rel="noopener">範例程式</a></p></section>
+<section><h2>接著可以看</h2><ul class="dots"><li><a href="webmcp.html">讓網站可以被 AI 操作</a></li><li><a href="agent-permission.html">AI 可以提議，權限由程式決定</a></li><li><a href="agent-memory.html">替 AI 設計記憶</a></li></ul></section>
+</div></div></section></main>
+<footer><div class="wrap"><p>內容整理自 DevFest Taipei 2026 講者公開分享的簡報，著作權屬於各講者。步驟、範本和求職用法是本站依簡報重點延伸的，不代表講者意見。本站與 Google 及主辦單位無關。</p><p>你的近況和進度只存在這個瀏覽器，不會上傳。</p></div></footer>
+<div class="toast" role="status"></div>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>
